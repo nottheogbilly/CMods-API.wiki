@@ -16,6 +16,7 @@ This is here to showcase all of those.
 6. mod.require(name) -- This is basically roblox luau require()
 7. mod.hudOnClick(name, fn) -- Binds a button defined in hud.json
 8. mod.ui -- A Persisent window (window, text, button)
+9. mod.hudOnClick("button", function() -- This makes a button actually work.
 
 ## obj
 1. obj:list() -- Lists all objects [The only sort-of vinalla thing about CMods.]
