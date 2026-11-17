@@ -31,6 +31,8 @@ Inorder to "compile" a mod use this wiki articile
 
 Debugging mods require cmods to be loaded with --Debug.
 
+IF you want to add ui, please see this articile. and add a hud.json to ur project.
+
 ## Asset based
 
 ### /world
