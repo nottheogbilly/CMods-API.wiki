@@ -2,8 +2,7 @@ This PAGE will let you
 
 1. Make a mod
 2. Test the mod.
-3. Get the mod ready for distrobution
-4. Distrubute the mod.
+3. Distrubute the mod.
 
 ## Making a mod [Structure]
 CLua requires a certian mod structure, as such Mods wont really work if you dont really follow the structure.
@@ -39,6 +38,16 @@ This simply replaces the built-in default.json put any json file and it'll repla
 
 ### /assets
 Anything put here will replace/add to /assets.
+
+## Testing a mod.
+Pretty simple, compile a mod then test it with [cmods --debug]
+
+I recommened having only YOUR Mod.
+
+## Distrubuting the mod.
+Like, just share the file with google drive
+
+maybe contact me on discord and i'll add it to cmods.nottheogbilly.qzz.io/mods
 
 ## Refrences
 [github.com/nottheogbilly/CMods-API/wiki/CLua's-Added-stuff!](https://github.com/nottheogbilly/CMods-API/wiki/CLua's-Added-stuff!)
