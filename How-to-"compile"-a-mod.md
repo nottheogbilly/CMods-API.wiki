@@ -24,7 +24,7 @@ Simply place your newly created modname.zip into blocksc/mods/
 
 <img width="410" height="286" alt="image" src="https://github.com/user-attachments/assets/7c3aa924-2747-4edb-9738-c32dc5d6345d" />
 
-And then launch the game [For V2 use --debug]
+And then launch the game [For V2+ use --debug]
 <img width="1335" height="755" alt="image" src="https://github.com/user-attachments/assets/2dcd4bcd-cc99-4e22-9bef-d4785cb7a0b9" />
 
 Since my mod is UI based i can see immediantly my mod has no issues!
