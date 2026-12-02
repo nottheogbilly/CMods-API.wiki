@@ -1,4 +1,4 @@
-## **NOT REQUIRED IN V3+**
+## **NOT REQUIRED IN V2+**
 
 Hud.json is the way to add buttons, because yes.
 
