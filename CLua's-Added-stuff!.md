@@ -46,5 +46,5 @@ and
 
 3. ui.text("Text")
 
-Are pretty self expantory.
+The text basically is the text, in the button/andor text
 
