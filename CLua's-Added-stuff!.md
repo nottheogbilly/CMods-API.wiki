@@ -25,6 +25,7 @@ This is here to showcase all of those.
 4. obj.partname:Destroy() -- Destroys the object
 5. obj.partname:Clone() -- Clones the object.
 6. obj.partname.Name = "Name" -- Re-Names the part.
+7. obj.partname.Anchored = true/false -- Anchors/Unanchors the part. [v3+, half implmetion in v3-dev1 possibly]
 
 ## ui [Yes this is also seperate]
 1. ui.window(id, title, draw) id = id, title = title of the window, draw = a function
