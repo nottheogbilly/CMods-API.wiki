@@ -1,0 +1,20 @@
+# V1.
+Added Support for the pure basics for mods
+This is the basic mod support
+
+# V2.
+Support for v6
+Added --debug
+Removed hud.json being required.
+
+# V3-dev1.
+First DEVELOPMENT Build
+Support for v7
+"half" implmentation of objname.anchored
+
+# V3
+Implmentation of objname.Anchored
+Fixed UI
+Removed support for v6/v7
+made this changelog ig
+
