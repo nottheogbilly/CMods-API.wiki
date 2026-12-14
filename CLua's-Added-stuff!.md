@@ -11,7 +11,7 @@ This is here to showcase all of those.
 1. mod.id -- The ID of your mod
 2. mod.name -- The Name of your mod
 3. mod.version -- Version of your mod.
-4. mod.asset(name) -- Loads an asset from blocksc/assets [64kb per file, 512kb per mod]
+4. mod.asset(name) -- Loads an asset from blocksc/assets [64kb per file, 512kb per mod] [1MB per file, 10MB per mod for v3.1-dev1+]
 5. mod.assetNames() -- Lists all assets.
 6. mod.require(name) -- This is basically roblox luau require()
 7. mod.hudOnClick(name, fn) -- Binds a button defined in hud.json
@@ -26,6 +26,8 @@ This is here to showcase all of those.
 5. obj.partname:Clone() -- Clones the object.
 6. obj.partname.Name = "Name" -- Re-Names the part.
 7. obj.partname.Anchored = true/false -- Anchors/Unanchors the part. [v3+, half implmetion in v3-dev1 possibly]
+8. obj:save("name") -- Save's the map [./cmods/saves]
+9. obj:load("name") -- load's the map given.
 
 ## ui [Yes this is also seperate]
 1. ui.window(id, title, draw) id = id, title = title of the window, draw = a function
