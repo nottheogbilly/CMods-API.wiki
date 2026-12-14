@@ -26,3 +26,11 @@ Removed support for v6/v7
 
 made this changelog ig
 
+# V3.1-dev1.
+1st Development Build.
+
+Added obj:save() and obj:load
+
+Raised file limit [1MB per file, 10MB per mod]
+
+
