@@ -33,4 +33,11 @@ Added obj:save() and obj:load
 
 Raised file limit [1MB per file, 10MB per mod]
 
+# V3.1-dev2.
+Added Auto Updating
+
+Made download page WAY BETTER [and used an .sh file instead of a broken executable that wouldnt detect as an exectuable like what]
+
+WINDOWS SCRIPTING [but no ui yet.]
+
 
